@@ -1,0 +1,68 @@
+{
+  "series": "Tiệm Ảnh Cuối Ngõ",
+  "episode": 1,
+  "title": "Tiệm Ảnh Cuối Ngõ | Tập 1: Tấm ảnh đầu tiên",
+  "description": "An trở về bán tiệm ảnh của cha, nhưng phong bì đầu tiên khiến cô nghi ngờ câu chuyện mình đã tin suốt nhiều năm. Phim hư cấu; hình ảnh và giọng nói được tạo bằng AI.",
+  "scenes": [
+    {
+      "caption": "Ngày An trở về, người ta đã tháo một nửa bảng hiệu của tiệm ảnh. Cô đứng dưới mưa, nhìn hai chữ cuối còn sót lại: Cuối Ngõ. Ba năm rồi cô mới bước vào con phố này. Lần này, cô chỉ định ở lại đủ lâu để ký giấy bán tiệm.",
+      "image_prompt": "Cinematic Vietnamese romantic drama, vertical frame. A 27-year-old Vietnamese woman named An, chin-length straight black bob, cream blouse, dark navy jacket, stands in light rain before a small old photo studio with a faded blue sign in a narrow town alley, warm amber streetlight, deep blue and sepia palette, realistic fictional characters, no readable text, no logos.",
+      "image": "scene-1.png", "audio": "scene-1.wav"
+    },
+    {
+      "caption": "Cha cô từng mở tiệm này khi An mới biết đi. Rồi một ngày ông biến mất khỏi cuộc sống của hai mẹ con. Mẹ chỉ nói: Ông ấy đã chọn một cuộc đời khác. An lớn lên cùng câu nói đó, và chưa bao giờ hỏi thêm.",
+      "image_prompt": "Inside an old Vietnamese photo studio, wooden counter, film camera, family photo frames turned face down, dust in warm window light. An, 27, black bob, cream blouse and navy jacket, enters cautiously. Cinematic, emotional, vertical 9:16, no readable text, no logos.",
+      "image": "scene-2.png", "audio": "scene-2.wav"
+    },
+    {
+      "caption": "Trên quầy, cạnh chìa khóa và bản hợp đồng, có một hộp thiếc cũ. Hai mươi phong bì được xếp ngay ngắn bên trong, đánh số từ một đến hai mươi. Tờ giấy đặt trên cùng mang nét chữ của cha: Đừng bán tiệm trước khi xem tấm cuối cùng.",
+      "image_prompt": "Close-up of An's hands opening a worn tin box on a wooden photo studio counter, twenty aged cream envelopes with simple handwritten numbers, old film camera nearby, warm light and deep shadows, cinematic Vietnamese drama, vertical composition, avoid legible words or logos.",
+      "image": "scene-3.png", "audio": "scene-3.wav"
+    },
+    {
+      "caption": "An bật cười, một tiếng cười ngắn và lạnh. Đến cả khi không còn ở đây, ông vẫn muốn quyết định thay cô sao? Cô đẩy hộp thiếc sang bên, lấy bút ký. Nhưng mực vừa chạm giấy, một chiếc phong bì rơi xuống sàn.",
+      "image_prompt": "An, same 27-year-old Vietnamese woman with black bob, cream blouse, navy jacket, seated at old wooden studio counter holding pen over a property contract while one aged envelope falls to floor. Quiet tension, amber and navy cinematic lighting, vertical 9:16, no readable text.",
+      "image": "scene-4.png", "audio": "scene-4.wav"
+    },
+    {
+      "caption": "Bên ngoài, ai đó gõ cửa kính. Một người đàn ông cầm chiếc ô đen đứng dưới mái hiên. Anh tự giới thiệu là Nam, người sửa ảnh ở tiệm bên cạnh. Anh nhìn phong bì trên tay An, vẻ mặt thoáng đổi, rồi hỏi rất nhỏ: Cô đã mở cái nào chưa?",
+      "image_prompt": "At rainy glass door of old Vietnamese photo studio stands Nam, fictional Vietnamese man age 30, short black hair, olive overshirt, holding a black umbrella. Inside, An with chin-length black bob and navy jacket holds an old envelope. Amber alley light, cinematic romantic tension, vertical frame, no text.",
+      "image": "scene-5.png", "audio": "scene-5.wav"
+    },
+    {
+      "caption": "An không thích cách người lạ biết chuyện trong tiệm nhà mình. Cô hỏi Nam có quen cha cô không. Anh đáp: Tôi từng giúp ông phục hồi vài tấm ảnh. Câu trả lời nghe đơn giản, nhưng Nam không nhìn vào mắt cô. Anh chỉ nhìn con số một trên phong bì.",
+      "image_prompt": "Medium two-shot inside old photo studio: An, 27, black bob, cream blouse, navy jacket, suspicious expression; Nam, 30, short black hair, olive overshirt, avoids eye contact while looking at a cream envelope. Film cameras and old frames in background, warm moody lighting, 9:16 vertical.",
+      "image": "scene-6.png", "audio": "scene-6.wav"
+    },
+    {
+      "caption": "An xé mép phong bì. Bên trong là một tấm ảnh màu đã ngả vàng. Mẹ cô, bà Hạnh, đứng trước một bệnh viện bên cạnh cha An. Họ không cãi nhau. Ông đang cầm tay bà. Trên mặt sau là ngày chụp: hai năm sau ngày mẹ nói ông đã bỏ đi.",
+      "image_prompt": "Close-up of an aged color photograph held by An's hands. In the photo: her Vietnamese mother Hanh, age 52 now but younger in this old image, low tied dark hair, brown blouse, standing outside a hospital beside An's father Lam, gentle face, thin framed glasses, holding hands. Old photo paper, cinematic, no readable dates or text, vertical.",
+      "image": "scene-7.png", "audio": "scene-7.wav"
+    },
+    {
+      "caption": "An nhìn lại tấm ảnh lần thứ hai. Mẹ đã kể rằng suốt những năm ấy bà không hề gặp cha. Vậy ai đã chụp bức hình này? Và vì sao không ai nói với cô? Nam bước đến nhưng dừng lại khi thấy bàn tay An run lên.",
+      "image_prompt": "Close-up emotional portrait of An, fictional Vietnamese woman age 27 with chin-length black bob and navy jacket, looking at an old photograph with shaking hands in a dim photo studio. Nam, 30, olive overshirt, blurred in background, restrained emotion, deep blue and warm amber, vertical 9:16.",
+      "image": "scene-8.png", "audio": "scene-8.wav"
+    },
+    {
+      "caption": "Nam bảo có thể tấm ảnh đã bị ghi sai ngày. An muốn tin anh, dù chính anh nói nghe cũng không chắc. Cô đặt ảnh dưới ngọn đèn bàn. Một vết cắt mảnh chạy dọc mép phải, như thể từng có người thứ ba đứng trong khung hình.",
+      "image_prompt": "An and Nam examining a damaged old photograph under a brass desk lamp in a small vintage photo studio. Visible narrow cut along right edge of photo, suggestion of missing third person. An black bob navy jacket; Nam short black hair olive overshirt. Detailed hands, cinematic vertical frame, no legible text.",
+      "image": "scene-9.png", "audio": "scene-9.wav"
+    },
+    {
+      "caption": "Nam lặng người khi thấy vết cắt. An hỏi anh biết người bị xóa đi là ai không. Anh đáp quá nhanh: Không. Cô nhận ra lần đầu tiên Nam gọi tấm ảnh này là bức hình ở bệnh viện, trước cả khi cô cho anh thấy mặt trước.",
+      "image_prompt": "Tense close two-shot in old Vietnamese photo studio: An, 27, black bob, cream blouse and navy jacket, questioning Nam; Nam, 30, olive overshirt, frozen expression beside desk lamp and damaged photograph. Rain on window behind, intimate realistic drama, vertical 9:16.",
+      "image": "scene-10.png", "audio": "scene-10.wav"
+    },
+    {
+      "caption": "Điện thoại An reo. Là mẹ. An định hỏi ngay, nhưng phía bên kia bà Hạnh chỉ nói một câu: Con đã vào tiệm rồi phải không? Đừng mở những phong bì đó. Giọng mẹ không giận dữ. Nó giống một lời cầu xin hơn.",
+      "image_prompt": "An holding phone to ear in dim old photo studio, shocked expression, old envelopes spread on counter. Her mother Hanh appears only as subtle memory reflection in rainy window: Vietnamese woman 52, low tied graying black hair, brown blouse. Warm amber and dark blue cinematic palette, vertical, no text.",
+      "image": "scene-11.png", "audio": "scene-11.wav"
+    },
+    {
+      "caption": "An lật tấm ảnh thêm một lần. Dưới mép giấy bị cắt, cô thấy vài chữ viết chì rất nhạt: Đừng để An biết. Cô ngẩng lên. Nam vẫn đứng đó, chiếc ô còn nhỏ nước xuống sàn. Lần này, người cô muốn hỏi trước không phải mẹ, mà là anh.",
+      "image_prompt": "Final dramatic frame: An, 27, black bob, navy jacket, holds old damaged photograph and looks directly at Nam, 30, short black hair, olive overshirt, black umbrella dripping on the studio floor. Heavy silence, old photo envelopes on wooden counter, amber lamp against blue rain, vertical 9:16, no readable text.",
+      "image": "scene-12.png", "audio": "scene-12.wav"
+    }
+  ]
+}

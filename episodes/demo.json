@@ -1,0 +1,23 @@
+{
+  "series": "Tin Nhắn Gửi Nhầm",
+  "episode": 0,
+  "title": "Tin Nhắn Gửi Nhầm | Tập 1",
+  "description": "Phim tình cảm hư cấu được sản xuất với AI. Giọng nói và hình ảnh là tổng hợp.",
+  "scenes": [
+    {
+      "caption": "Một tin nhắn xuất hiện sau ba năm im lặng.",
+      "image": "scene-1.svg",
+      "audio": "scene-1.wav"
+    },
+    {
+      "caption": "Người gửi biết điều chỉ hai người từng biết.",
+      "image": "scene-2.svg",
+      "audio": "scene-2.wav"
+    },
+    {
+      "caption": "Cô quyết định trả lời: Anh là ai?",
+      "image": "scene-3.svg",
+      "audio": "scene-3.wav"
+    }
+  ]
+}
